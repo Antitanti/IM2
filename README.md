@@ -22,11 +22,11 @@ wie vorgestellt.
 Manche Flaggen, wie zb die Schweiz konnten wir nicht gleich formatieren wie die normalen im Kästchen.
 Es gibt vereinzelt Länder die es nicht findet und bei falsch-schreibung erkennt es das Land nicht.
 
-##Resourcen
+## Resourcen
 Unsere "REST Countries API": https://restcountries.com/v3.1/name/deutschland
 Unterlagen aus dem Kurs
 
-##Sonstiges
+## Sonstiges
 Wir sind zufrieden mit unserem Projekt. Natürlich könnte man es noch weiter ausschmücken und vertieft gestalten.
 
 
